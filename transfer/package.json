@@ -1,0 +1,8 @@
+{
+  "name": "transfer-study",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Late-edit test on an independently developed offline-first app (Joplin terminal client).",
+  "scripts": { "transfer": "python3 run_transfer.py 10" },
+  "dependencies": { "joplin": "3.7.1" }
+}

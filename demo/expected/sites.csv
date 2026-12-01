@@ -1,0 +1,7 @@
+month,app_swift_lines,test_swift_lines,db_write_sites,listener_sites,transaction_sites,http_request_sites
+2025-01,13,0,1,0,0,0
+2025-02,13,0,1,0,0,0
+2025-03,15,0,2,1,0,0
+2025-04,15,0,2,1,0,0
+2025-05,15,0,2,1,0,0
+2025-06,28,0,3,1,1,1
