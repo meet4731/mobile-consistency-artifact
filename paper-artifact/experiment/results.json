@@ -1,0 +1,544 @@
+{
+ "started": "2026-12-01T22:09:29.920Z",
+ "finished": "2026-12-01T22:18:15.517Z",
+ "backend": "Cloud Firestore emulator",
+ "node": "v26.3.0",
+ "lostUpdates": [
+  {
+   "strategy": "A",
+   "tablets": 2,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 132,
+   "trialsWithLoss": 60
+  },
+  {
+   "strategy": "A",
+   "tablets": 2,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 15,
+   "trialsWithLoss": 14
+  },
+  {
+   "strategy": "A",
+   "tablets": 2,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 3,
+   "trialsWithLoss": 3
+  },
+  {
+   "strategy": "A",
+   "tablets": 4,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 474,
+   "trialsWithLoss": 60
+  },
+  {
+   "strategy": "A",
+   "tablets": 4,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 114,
+   "trialsWithLoss": 54
+  },
+  {
+   "strategy": "A",
+   "tablets": 4,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 31,
+   "trialsWithLoss": 27
+  },
+  {
+   "strategy": "B",
+   "tablets": 2,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "B",
+   "tablets": 2,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "B",
+   "tablets": 2,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "B",
+   "tablets": 4,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "B",
+   "tablets": 4,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "B",
+   "tablets": 4,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 2,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 2,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 2,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 480,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 4,
+   "meanGapMs": 100,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 4,
+   "meanGapMs": 1000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  },
+  {
+   "strategy": "C",
+   "tablets": 4,
+   "meanGapMs": 5000,
+   "trials": 60,
+   "itemsWritten": 960,
+   "itemsLost": 0,
+   "trialsWithLoss": 0
+  }
+ ],
+ "lateWriteAfterReconnect": [
+  {
+   "design": "filter",
+   "rules": "open.rules",
+   "staleReset": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 0,
+      "rejected": 0,
+      "notFound": 100,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 100,
+     "oldItemChanged": 0,
+     "oldItemPresent": 0,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 0,
+     "newSittingStoredStateIntact": 0
+    }
+   },
+   "staleKept": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 100,
+     "oldItemChanged": 100,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 0,
+     "newSittingStoredStateIntact": 0
+    }
+   },
+   "control": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 100,
+     "oldItemChanged": 100,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 100,
+     "newSittingStoredStateIntact": 0
+    }
+   }
+  },
+  {
+   "design": "stamp",
+   "rules": "open.rules",
+   "staleReset": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 0,
+      "rejected": 0,
+      "notFound": 100,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 100,
+     "lateItemStored": 100,
+     "oldItemChanged": 0,
+     "oldItemPresent": 0,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 100,
+     "lateItemShownByFilteringClient": 100,
+     "newSittingStoredStateIntact": 0
+    }
+   },
+   "staleKept": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 100,
+     "lateItemStored": 100,
+     "oldItemChanged": 100,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 100,
+     "lateItemShownByFilteringClient": 100,
+     "newSittingStoredStateIntact": 0
+    }
+   },
+   "control": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 100,
+     "oldItemChanged": 100,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 100,
+     "newSittingStoredStateIntact": 0
+    }
+   }
+  },
+  {
+   "design": "rule",
+   "rules": "fenced.rules",
+   "staleReset": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 0,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 0,
+     "oldItemChanged": 0,
+     "oldItemPresent": 0,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 0,
+     "newSittingStoredStateIntact": 100
+    }
+   },
+   "staleKept": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 0,
+      "rejected": 100,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 0,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 0,
+     "oldItemChanged": 0,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 0,
+     "newSittingStoredStateIntact": 100
+    }
+   },
+   "control": {
+    "trials": 100,
+    "lateWrites": {
+     "tableField": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemCreate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemUpdate": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     },
+     "itemDelete": {
+      "accepted": 100,
+      "rejected": 0,
+      "notFound": 0,
+      "other": 0
+     }
+    },
+    "after": {
+     "tableNoteChanged": 100,
+     "tableBackOnOldSitting": 0,
+     "lateItemStored": 100,
+     "oldItemChanged": 100,
+     "oldItemPresent": 100,
+     "otherTabletItemMissing": 0,
+     "otherTabletItemHiddenByFilter": 0,
+     "lateItemShownByFilteringClient": 100,
+     "newSittingStoredStateIntact": 0
+    }
+   }
+  }
+ ]
+}
