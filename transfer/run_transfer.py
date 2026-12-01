@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Transfer study driver. See PROTOCOL.md. Usage: python3 run_transfer.py [trials_per_case]"""
+"""Second-case driver (Joplin terminal client), four cells. See PROTOCOL.md.
+Usage: python3 run_transfer.py [trials_per_case]"""
 import subprocess, sqlite3, json, os, shutil, sys, time, datetime, glob, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -43,8 +44,11 @@ version = j("A", "version").splitlines()[0]
 libver = json.load(open(os.path.join(HERE, "node_modules", "@joplin", "lib", "package.json")))["version"]
 automerge = j("A", "config", "sync.autoMergeConflicts")
 
-BASE, A_EDIT, B_NEW = "Check stock", "Check stock and call supplier (A, offline)", "Stock ordered, awaiting delivery (B, after reopening)"
-CASES = ["control", "transition_same_line", "transition_only"]
+BASE, A_EDIT, B_NEW = "Check stock", "Check stock and call supplier (A, offline)", "Stock ordered, awaiting delivery (B, online)"
+# two factors: was the to-do completed and reopened, and did B rewrite the same line, while A was offline
+CASES = ["control", "open_same_line", "transition_only", "transition_same_line"]
+FACTORS = {"control": ("open", "none"), "open_same_line": ("open", "same"),
+           "transition_only": ("reopened", "none"), "transition_same_line": ("reopened", "same")}
 trials = []
 for n in range(N):
     for case in CASES:
@@ -55,15 +59,18 @@ for n in range(N):
         j("A", "sync"); j("B", "sync")
         # A is offline from here: it changes the line and does not synchronise
         j("A", "set", nid[:8], "body", A_EDIT)
-        if case != "control":
-            j("B", "done", nid[:8]); j("B", "sync")          # close
+        lifecycle, other = FACTORS[case]
+        if lifecycle == "reopened":
+            j("B", "done", nid[:8]); j("B", "sync")          # complete, and synchronise before reopening
             j("B", "undone", nid[:8])                        # reopen
-            if case == "transition_same_line": j("B", "set", nid[:8], "body", B_NEW)
-            j("B", "sync")
+        if other == "same": j("B", "set", nid[:8], "body", B_NEW)
+        if case != "control": j("B", "sync")
         # A reconnects
         j("A", "sync"); j("A", "sync"); j("B", "sync"); j("A", "sync")
-        t = {"n": n, "case": case, "stored": stored(nid), "shown_A": shown("A", nid), "shown_B": shown("B", nid),
+        t = {"n": n, "case": case, "lifecycle": lifecycle, "other_edit": other, "stored": stored(nid), "shown_A": shown("A", nid), "shown_B": shown("B", nid),
              "conflict_copies_A": conflicts("A", title), "conflict_copies_B": conflicts("B", title)}
+        t["queued_edit"] = ("applied" if t["stored"]["body"] == A_EDIT else
+                            "conflict_copy" if A_EDIT in t["conflict_copies_A"] else "lost")
         trials.append(t)
         print(json.dumps(t), flush=True)
 
@@ -72,6 +79,9 @@ summary = {}
 for case in CASES:
     summary[case] = {
         "trials": tally(case, lambda t: True),
+        "queued_edit_applied": tally(case, lambda t: t["queued_edit"] == "applied"),
+        "queued_edit_kept_as_conflict_copy": tally(case, lambda t: t["queued_edit"] == "conflict_copy"),
+        "queued_edit_lost": tally(case, lambda t: t["queued_edit"] == "lost"),
         "stored_is_A_edit": tally(case, lambda t: t["stored"]["body"] == A_EDIT),
         "stored_is_B_text": tally(case, lambda t: t["stored"]["body"] == B_NEW),
         "stored_is_base": tally(case, lambda t: t["stored"]["body"] == BASE),

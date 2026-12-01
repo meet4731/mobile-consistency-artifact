@@ -26,13 +26,16 @@ production data are not included (see "What is not here, and why").
       exp.mjs                the emulator experiment (Section 3, "Controlled comparison")
       fenced.rules           the database rule under test
       open.rules             no check in the database (the earlier design)
-      results.json           the run reported in the paper
+      results.json           the run reported in the paper (Table 2)
+      exp2x2.mjs             the two-factor late-edit test, final rule only (Table 3, POS column)
+      results-2x2.json       the run reported in the paper, with every trial
       expected-summary.txt   the last lines the run prints
       README.txt             design of the experiment
     transfer/
-      PROTOCOL.md            selection criteria, version and expected outcomes for the second case
-      run_transfer.py        the late-edit test on the Joplin terminal client (Section 3, "Second case")
-      transfer-results.json  the run reported in the paper (Table 3)
+      PROTOCOL.md            selection criteria, version, expected outcomes, and the two-factor addendum
+      run_transfer.py        the two-factor late-edit test on the Joplin terminal client (Table 3, Joplin column)
+      transfer-results.json  the run reported in the paper, with every trial
+      transfer-results-run1.json  the earlier three-case run, kept unchanged
       package.json           pins the client version
     demo/
       make_demo_repo.sh      builds a synthetic three-commit repository
@@ -85,18 +88,42 @@ what was stored afterwards. The paper's stale case is `staleReset`; "in both var
 refers to `staleReset` and `staleKept`. `stamp` is the in-between check: the table write
 carries the sitting identifier and the database does not check it.
 
-## Run the second case (about ten minutes)
+## Reproduce Table 3 (two factors, two apps)
 
-It installs the Joplin terminal client from npm and synchronises two local profiles through
-a local directory. It touches no account and no outside service. It needs Node.js 18 or
-newer and Python 3.
+Table 3 asks what happens to an edit that client A queued while offline, by two factors:
+whether the object was closed and reopened meanwhile, and whether client B rewrote the
+same text. `transfer/PROTOCOL.md` holds the cell definitions, the mapping of earlier
+trials to cells, and the outcomes expected before the runs.
+
+POS column (about two minutes; Node.js 20 or newer, Java 21 or newer):
+
+    cd experiment && npm install && npm run matrix
+
+It prints four lines, one per cell, and writes `results-2x2.json`.
+
+Joplin column (about fifteen minutes; Node.js 18 or newer, Python 3). It installs the
+Joplin terminal client from npm and synchronises two local profiles through a local
+directory. It touches no account and no outside service.
 
     cd transfer && npm install && npm run transfer
 
-`transfer-results.json` holds, for each of the three cases, ten trials with the text stored
-in the synchronisation target, the text each client shows, and the conflict copies each
-client holds, followed by a summary. Read `transfer/PROTOCOL.md` first: it states what was
-expected and discloses that one exploratory run preceded the protocol.
+It prints one line per trial and a summary, and writes `transfer-results.json`.
+
+How the cells of Table 3 map to the two result files (`summary`, then the key):
+
+| Table 3 row | POS, `experiment/results-2x2.json` | Joplin, `transfer/transfer-results.json` |
+|---|---|---|
+| Open, text untouched | `open_none` | `control` |
+| Open, B rewrote it | `open_same` | `open_same_line` |
+| Reopened, text untouched | `reopened_none` | `transition_only` |
+| Reopened, B rewrote it | `reopened_same` | `transition_same_line` |
+
+In the POS file, `queued_edit_accepted` and `queued_edit_rejected` say what the database
+did with A's edit; `stored_is_A_edit`, `stored_is_B_text` and `stored_is_empty` say what
+is stored; `A_shows_...` and `B_shows_...` say what each tablet reads afterwards. In the
+Joplin file, `queued_edit_applied` and `queued_edit_kept_as_conflict_copy` say what the
+synchroniser did with A's edit; the `stored_...` and `..._shows_...` keys have the same
+meaning. Both files list every trial under `trials`. No count should vary between runs.
 
 ## From claim to evidence
 
@@ -112,7 +139,8 @@ expected and discloses that one exploratory run preceded the protocol.
 | Server request sites 0 to 28 | same file, column `http_request_sites` |
 | Six writes from cached state at the peak, seven at the end | `data/manual_audit.csv` |
 | Late-write outcomes of the three checks (Table 2) | `experiment/results.json`, `lateWriteAfterReconnect`, case `staleReset` |
-| Second app: late edit kept aside when newer text exists, applied after a close and reopen (Table 3) | `transfer/transfer-results.json`, `summary` |
+| POS rule: late edit accepted in both open cells (replacing B's text when B rewrote it), rejected in both reopened cells (Table 3) | `experiment/results-2x2.json`, `summary` |
+| Joplin: late edit applied when the text was untouched, also after completion and reopening; kept as a conflict copy when B rewrote the line (Table 3) | `transfer/transfer-results.json`, `summary` |
 | (not reported in the paper) the phone client never matched the read-then-write pattern | `data/phone_monthly_exposure.csv`, column `rmw_unguarded` |
 | Monthly rates 1.6 to 3.4 of defect-keyword commits | `data/tablet_commits.csv`, see "Periods in the data" |
 | Whole-list rewrites lost 132 of 480 and 474 of 960 items at 0.1 s, 3 of 480 and 31 of 960 at 5 s | `experiment/results.json`, `lostUpdates`, strategy A, 2 and 4 tablets at 100 ms and at 5000 ms |
@@ -121,7 +149,7 @@ expected and discloses that one exploratory run preceded the protocol.
 | Identifier sent but not enforced: table returned to the old sitting, late item shown, new item hidden | same, design `stamp`, case `staleReset` (`tableBackOnOldSitting`, `lateItemShownByFilteringClient`, `otherTabletItemHiddenByFilter`) |
 | Rule: stale writes rejected, new sitting intact, control accepted | same, design `rule`, cases `staleReset`, `staleKept`, `control` |
 
-What a reviewer can reproduce: both experiments, and the behaviour of the scripts on the
+What a reviewer can reproduce: the three experiments, and the behaviour of the scripts on the
 synthetic repository in `demo/`. What a reviewer cannot reproduce: the files in `data/`, which were computed
 from private code, and the manual audit, which was read against that code.
 

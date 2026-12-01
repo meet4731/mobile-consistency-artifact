@@ -60,3 +60,58 @@ A, without synchronising, changes the line. B performs the case's steps and sync
 A synchronises twice, B synchronises. We then record the text and completion state stored
 in the synchronisation target, the text each client shows for the to-do (`joplin cat`),
 and the notes each client holds in its Conflicts notebook. Ten trials per case.
+
+
+## Addendum: two-factor design (written 1 Dec 2026, 23:12 UTC, before the runs below)
+
+The first run had three Joplin cases. A reader asked which factor matters: the close and
+reopen, or a competing edit to the same text. This addendum separates the two factors and
+applies the same four cells to both apps.
+
+While client A is offline with one queued edit to a text field:
+
+| | B leaves the text unchanged | B rewrites the same text field |
+|---|---|---|
+| Object stays open | `open / none` | `open / same` |
+| Object is closed and reopened | `reopened / none` | `reopened / same` |
+
+### What earlier trials already covered (checked against the runner code)
+
+Joplin, run 1 (`transfer-results-run1.json`):
+- `control` is `open / none`: B does nothing.
+- `transition_only` is `reopened / none`: B completes, synchronises, reopens, synchronises.
+- `transition_same_line` is `reopened / same`: as above, and B rewrites the line before its
+  second synchronisation.
+- `open / same` was not run.
+
+POS (`experiment/exp.mjs`): none of the four cells was run with matching operations. In
+every earlier trial tablet B added an item, a different document, and never rewrote the
+table field that A's queued write changes. The earlier trials therefore stand as reported
+in the paper's late-write table, and all four cells are run fresh here.
+
+### What is run now
+
+- Joplin: all four cells, 10 trials each, in one run of `run_transfer.py`, so that one
+  file (`transfer-results.json`) holds per-trial output for the whole table. Three of the
+  four cells repeat run 1 and are therefore not blind. Run 1 is kept unchanged.
+- POS: all four cells, 100 trials each, final design only (`fenced.rules`), with
+  `experiment/exp2x2.mjs`. The queued edit is an update of the table's note that carries
+  the sitting identifier A saw. A close and reopen is the reset used in `exp.mjs`: the
+  server clears the note and issues a new identifier. B's rewrite carries the identifier
+  current at that moment. Output: `experiment/results-2x2.json`.
+
+For every trial both runners record the text stored, the text each client shows, and what
+happened to the queued edit (POS: accepted or rejected; Joplin: applied, kept as a
+conflict copy, or lost).
+
+### Expected outcomes, stated before running
+
+| Cell | POS, final design | Joplin |
+|---|---|---|
+| open / none | accepted; A's text stored | applied (seen in run 1) |
+| open / same | accepted, because the identifier still matches; A's text replaces B's and no copy of B's text is kept | B's text stays; A's edit kept as a conflict copy (not yet observed; from the documentation) |
+| reopened / none | rejected; note stays empty | applied (seen in run 1) |
+| reopened / same | rejected; B's text stays | B's text stays; A's edit kept as a conflict copy (seen in run 1) |
+
+The POS expectations follow from reading the rule: it compares identifiers and nothing
+else. They had not been run when this was written. Whatever is observed is reported.

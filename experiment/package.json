@@ -7,7 +7,8 @@
  "scripts": {
   "experiment": "firebase emulators:exec --only firestore --project demo-open \"node exp.mjs\"",
   "quick": "firebase emulators:exec --only firestore --project demo-open \"node exp.mjs --quick\"",
-  "selftest": "node exp.mjs --mock --quick"
+  "selftest": "node exp.mjs --mock --quick",
+  "matrix": "firebase emulators:exec --only firestore --project demo-open \"node exp2x2.mjs\""
  },
  "dependencies": {
   "@firebase/rules-unit-testing": "^6.0.0",

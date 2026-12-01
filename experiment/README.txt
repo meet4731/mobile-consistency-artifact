@@ -53,3 +53,16 @@ Results are printed and saved to results.json. The last lines of the output are 
 nine-line summary of Part 2.
 `npm run quick` is a one-minute version to check that everything works.
 `npm run selftest` checks the script itself without the emulator; its output is not evidence.
+
+
+Two-factor late-edit test (exp2x2.mjs)
+--------------------------------------
+Final design only (fenced.rules). Tablet A queues one edit to the table's note while
+offline. Meanwhile the sitting stays open or the table is reset and reopened, and tablet B
+leaves the note alone or rewrites it. Four cells, 100 trials each. For every trial the
+script records whether the database accepted or rejected A's edit, what is stored, and
+what each tablet shows.
+
+  npm run matrix          (about two minutes)
+
+Results are printed and saved to results-2x2.json.
