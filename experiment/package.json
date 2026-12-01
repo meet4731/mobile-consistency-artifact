@@ -1,0 +1,17 @@
+{
+ "name": "pos-consistency-experiment",
+ "version": "1.0.0",
+ "private": true,
+ "type": "module",
+ "description": "Reproduction experiment: lost updates and fencing on the Cloud Firestore emulator",
+ "scripts": {
+  "experiment": "firebase emulators:exec --only firestore --project demo-open \"node exp.mjs\"",
+  "quick": "firebase emulators:exec --only firestore --project demo-open \"node exp.mjs --quick\"",
+  "selftest": "node exp.mjs --mock --quick"
+ },
+ "dependencies": {
+  "@firebase/rules-unit-testing": "^6.0.0",
+  "firebase": "^13.4.0",
+  "firebase-tools": "^15.37.0"
+ }
+}

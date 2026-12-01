@@ -1,0 +1,4 @@
+seq,date,era,files_changed,insertions,deletions,sync_lines_added,sync_lines_removed,fix_keyword,file_move
+1,2025-01-15,E1 whole-table overwrite,1,13,0,1,0,0,0
+2,2025-03-10,E2 overwrite + upload flag,1,8,6,3,1,1,0
+3,2025-06-20,"E3 per-item docs, live sync",1,13,0,3,0,0,0

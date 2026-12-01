@@ -1,0 +1,7 @@
+Late write after reconnecting (accepted writes out of trials):
+  filter staleReset accepted: tableField 100/100, itemCreate 100/100, itemUpdate 0/100 (100 not found), itemDelete 100/100 | stored late item 100/100, shown by filtering client 0/100, note changed 100/100, new sitting intact 0/100
+  filter staleKept  accepted: tableField 100/100, itemCreate 100/100, itemUpdate 100/100, itemDelete 100/100 | stored late item 100/100, shown by filtering client 0/100, note changed 100/100, new sitting intact 0/100
+  filter control    accepted: tableField 100/100, itemCreate 100/100, itemUpdate 100/100, itemDelete 100/100 | stored late item 100/100, shown by filtering client 100/100, note changed 100/100, new sitting intact n/a
+  rule   staleReset accepted: tableField 0/100, itemCreate 0/100, itemUpdate 0/100, itemDelete 100/100 | stored late item 0/100, shown by filtering client 0/100, note changed 0/100, new sitting intact 100/100
+  rule   staleKept  accepted: tableField 0/100, itemCreate 0/100, itemUpdate 0/100, itemDelete 100/100 | stored late item 0/100, shown by filtering client 0/100, note changed 0/100, new sitting intact 100/100
+  rule   control    accepted: tableField 100/100, itemCreate 100/100, itemUpdate 100/100, itemDelete 100/100 | stored late item 100/100, shown by filtering client 100/100, note changed 100/100, new sitting intact n/a
