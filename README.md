@@ -11,7 +11,7 @@ production data are not included (see "What is not here, and why").
 ## Contents
 
     scripts/
-      mine_commits.py        per-commit dataset (Section 8, defect-keyword commit rates)
+      mine_commits.py        per-commit dataset (Section 3, repository mining)
       snapshot_metrics.py    month-end counts of write, listener and server-call sites (Figure 1, Section 5)
       exposure_metrics.py    month-end exposure measures (Figure 1, Section 5)
       audit_helper.py        lists used for the manual audit (Section 3, "Audit of the exposure measure")
@@ -36,6 +36,7 @@ production data are not included (see "What is not here, and why").
       run_transfer.py        the two-factor late-edit test on the Joplin terminal client (Table 3, Joplin column)
       transfer-results.json  the run reported in the paper, with every trial
       transfer-results-run1.json  the earlier three-case run, kept unchanged
+      transfer-results-run2-10-per-cell.json  the first four-cell run, 10 trials per cell, kept unchanged
       package.json           pins the client version
     demo/
       make_demo_repo.sh      builds a synthetic three-commit repository
@@ -101,11 +102,13 @@ POS column (about two minutes; Node.js 20 or newer, Java 21 or newer):
 
 It prints four lines, one per cell, and writes `results-2x2.json`.
 
-Joplin column (about fifteen minutes; Node.js 18 or newer, Python 3). It installs the
-Joplin terminal client from npm and synchronises two local profiles through a local
-directory. It touches no account and no outside service.
+Joplin column (about 75 minutes for 100 trials per cell; Node.js 18 or newer, Python 3).
+It installs the Joplin terminal client from npm and synchronises two local profiles
+through a local directory. It touches no account and no outside service.
 
     cd transfer && npm install && npm run transfer
+
+A shorter check with 10 trials per cell takes about eight minutes: `npm run quick`.
 
 It prints one line per trial and a summary, and writes `transfer-results.json`.
 
@@ -142,7 +145,7 @@ meaning. Both files list every trial under `trials`. No count should vary betwee
 | POS rule: late edit accepted in both open cells (replacing B's text when B rewrote it), rejected in both reopened cells (Table 3) | `experiment/results-2x2.json`, `summary` |
 | Joplin: late edit applied when the text was untouched, also after completion and reopening; kept as a conflict copy when B rewrote the line (Table 3) | `transfer/transfer-results.json`, `summary` |
 | (not reported in the paper) the phone client never matched the read-then-write pattern | `data/phone_monthly_exposure.csv`, column `rmw_unguarded` |
-| Monthly rates 1.6 to 3.4 of defect-keyword commits | `data/tablet_commits.csv`, see "Periods in the data" |
+| (not reported in the paper) monthly rates 1.6 to 3.4 of defect-keyword commits, with no trend | `data/tablet_commits.csv`, see "Periods in the data" |
 | Whole-list rewrites lost 132 of 480 and 474 of 960 items at 0.1 s, 3 of 480 and 31 of 960 at 5 s | `experiment/results.json`, `lostUpdates`, strategy A, 2 and 4 tablets at 100 ms and at 5000 ms |
 | Atomic appends and item documents lost none | same, strategies B and C |
 | Client-side check: stale writes accepted, late item stored and hidden, note overwritten | `experiment/results.json`, `lateWriteAfterReconnect`, design `filter`, case `staleReset` |
@@ -215,7 +218,7 @@ terminology settled. They map to the paper as follows.
 | E4 + payment lease | 13 Oct 2025 | D5 |
 | E5 global listeners, forced sync | 11 Aug 2026 | D5 after the listener consolidation |
 
-The monthly rates of defect-keyword commits quoted in the Limitations (1.6 to 3.4 per
+The monthly rates of defect-keyword commits (not reported in the paper; they showed no trend: 1.6 to 3.4 per
 month; by period 1.9, 2.8, 3.4, 2.4, 1.6) are,
 for E1 to E5, the number of commits with `fix_keyword` = 1 and at least one changed
 synchronisation line, excluding `file_move` rows, divided by the length of the period in

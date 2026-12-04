@@ -115,3 +115,18 @@ conflict copy, or lost).
 
 The POS expectations follow from reading the rule: it compares identifiers and nothing
 else. They had not been run when this was written. Whatever is observed is reported.
+
+
+## Addendum 2: more trials (written 2 Dec 2026, 12:57 UTC, before the run below)
+
+The four-cell Joplin run above had 10 trials per cell. To match the 100 trials per cell
+of the POS column, the same runner is run again, unchanged, with 100 trials per cell:
+
+    python3 run_transfer.py 100
+
+Nothing else changes: same client version, same cells, same texts, same order of
+operations. The 10-per-cell run is kept as `transfer-results-run2-10-per-cell.json`, and
+`transfer-results.json` is replaced by the new run.
+
+Expected: the same outcome in every trial of a cell as in the 10-per-cell run. Any trial
+that differs is reported in the paper as it occurred.

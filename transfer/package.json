@@ -4,7 +4,8 @@
   "private": true,
   "description": "Two-factor late-edit test on an independently developed offline-first app (Joplin terminal client).",
   "scripts": {
-    "transfer": "python3 run_transfer.py 10"
+    "transfer": "python3 run_transfer.py 100",
+    "quick": "python3 run_transfer.py 10"
   },
   "dependencies": {
     "joplin": "3.7.1"

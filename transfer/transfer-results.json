@@ -1,10 +1,10 @@
 {
- "finished": "2026-12-01T23:19:40.584748Z",
+ "finished": "2026-12-02T14:12:53.643547Z",
  "client": "Joplin CLI Client",
  "shared_library": "@joplin/lib 3.7.4",
  "auto_merge_setting": "sync.autoMergeConflicts = true",
  "sync_target": "local directory (file system target)",
- "trials_per_case": 10,
+ "trials_per_case": 100,
  "texts": {
   "base": "Check stock",
   "A_edit": "Check stock and call supplier (A, offline)",
@@ -12,68 +12,68 @@
  },
  "summary": {
   "control": {
-   "trials": 10,
-   "queued_edit_applied": 10,
+   "trials": 100,
+   "queued_edit_applied": 100,
    "queued_edit_kept_as_conflict_copy": 0,
    "queued_edit_lost": 0,
-   "stored_is_A_edit": 10,
+   "stored_is_A_edit": 100,
    "stored_is_B_text": 0,
    "stored_is_base": 0,
    "stored_completed": 0,
-   "A_shows_A_edit": 10,
+   "A_shows_A_edit": 100,
    "A_shows_B_text": 0,
-   "B_shows_A_edit": 10,
+   "B_shows_A_edit": 100,
    "B_shows_B_text": 0,
    "A_has_conflict_copy_of_its_edit": 0,
    "B_has_any_conflict_copy": 0
   },
   "open_same_line": {
-   "trials": 10,
+   "trials": 100,
    "queued_edit_applied": 0,
-   "queued_edit_kept_as_conflict_copy": 10,
+   "queued_edit_kept_as_conflict_copy": 100,
    "queued_edit_lost": 0,
    "stored_is_A_edit": 0,
-   "stored_is_B_text": 10,
+   "stored_is_B_text": 100,
    "stored_is_base": 0,
    "stored_completed": 0,
    "A_shows_A_edit": 0,
-   "A_shows_B_text": 10,
+   "A_shows_B_text": 100,
    "B_shows_A_edit": 0,
-   "B_shows_B_text": 10,
-   "A_has_conflict_copy_of_its_edit": 10,
-   "B_has_any_conflict_copy": 10
+   "B_shows_B_text": 100,
+   "A_has_conflict_copy_of_its_edit": 100,
+   "B_has_any_conflict_copy": 100
   },
   "transition_only": {
-   "trials": 10,
-   "queued_edit_applied": 10,
+   "trials": 100,
+   "queued_edit_applied": 100,
    "queued_edit_kept_as_conflict_copy": 0,
    "queued_edit_lost": 0,
-   "stored_is_A_edit": 10,
+   "stored_is_A_edit": 100,
    "stored_is_B_text": 0,
    "stored_is_base": 0,
    "stored_completed": 0,
-   "A_shows_A_edit": 10,
+   "A_shows_A_edit": 100,
    "A_shows_B_text": 0,
-   "B_shows_A_edit": 10,
+   "B_shows_A_edit": 100,
    "B_shows_B_text": 0,
    "A_has_conflict_copy_of_its_edit": 0,
    "B_has_any_conflict_copy": 0
   },
   "transition_same_line": {
-   "trials": 10,
+   "trials": 100,
    "queued_edit_applied": 0,
-   "queued_edit_kept_as_conflict_copy": 10,
+   "queued_edit_kept_as_conflict_copy": 100,
    "queued_edit_lost": 0,
    "stored_is_A_edit": 0,
-   "stored_is_B_text": 10,
+   "stored_is_B_text": 100,
    "stored_is_base": 0,
    "stored_completed": 0,
    "A_shows_A_edit": 0,
-   "A_shows_B_text": 10,
+   "A_shows_B_text": 100,
    "B_shows_A_edit": 0,
-   "B_shows_B_text": 10,
-   "A_has_conflict_copy_of_its_edit": 10,
-   "B_has_any_conflict_copy": 10
+   "B_shows_B_text": 100,
+   "A_has_conflict_copy_of_its_edit": 100,
+   "B_has_any_conflict_copy": 100
   }
  },
  "trials": [
@@ -740,6 +740,6126 @@
   },
   {
    "n": 9,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 10,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 10,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 10,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 10,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 11,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 11,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 11,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 11,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 12,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 12,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 12,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 12,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 13,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 13,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 13,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 13,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 14,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 14,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 14,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 14,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 15,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 15,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 15,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 15,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 16,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 16,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 16,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 16,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 17,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 17,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 17,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 17,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 18,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 18,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 18,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 18,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 19,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 19,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 19,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 19,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 20,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 20,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 20,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 20,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 21,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 21,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 21,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 21,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 22,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 22,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 22,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 22,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 23,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 23,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 23,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 23,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 24,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 24,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 24,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 24,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 25,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 25,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 25,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 25,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 26,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 26,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 26,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 26,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 27,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 27,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 27,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 27,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 28,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 28,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 28,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 28,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 29,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 29,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 29,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 29,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 30,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 30,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 30,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 30,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 31,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 31,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 31,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 31,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 32,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 32,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 32,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 32,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 33,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 33,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 33,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 33,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 34,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 34,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 34,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 34,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 35,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 35,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 35,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 35,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 36,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 36,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 36,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 36,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 37,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 37,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 37,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 37,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 38,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 38,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 38,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 38,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 39,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 39,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 39,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 39,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 40,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 40,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 40,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 40,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 41,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 41,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 41,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 41,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 42,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 42,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 42,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 42,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 43,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 43,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 43,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 43,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 44,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 44,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 44,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 44,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 45,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 45,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 45,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 45,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 46,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 46,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 46,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 46,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 47,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 47,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 47,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 47,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 48,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 48,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 48,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 48,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 49,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 49,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 49,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 49,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 50,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 50,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 50,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 50,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 51,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 51,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 51,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 51,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 52,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 52,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 52,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 52,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 53,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 53,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 53,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 53,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 54,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 54,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 54,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 54,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 55,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 55,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 55,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 55,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 56,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 56,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 56,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 56,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 57,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 57,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 57,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 57,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 58,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 58,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 58,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 58,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 59,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 59,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 59,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 59,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 60,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 60,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 60,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 60,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 61,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 61,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 61,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 61,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 62,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 62,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 62,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 62,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 63,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 63,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 63,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 63,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 64,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 64,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 64,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 64,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 65,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 65,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 65,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 65,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 66,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 66,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 66,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 66,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 67,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 67,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 67,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 67,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 68,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 68,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 68,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 68,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 69,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 69,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 69,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 69,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 70,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 70,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 70,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 70,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 71,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 71,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 71,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 71,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 72,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 72,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 72,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 72,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 73,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 73,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 73,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 73,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 74,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 74,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 74,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 74,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 75,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 75,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 75,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 75,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 76,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 76,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 76,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 76,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 77,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 77,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 77,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 77,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 78,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 78,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 78,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 78,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 79,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 79,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 79,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 79,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 80,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 80,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 80,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 80,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 81,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 81,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 81,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 81,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 82,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 82,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 82,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 82,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 83,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 83,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 83,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 83,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 84,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 84,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 84,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 84,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 85,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 85,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 85,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 85,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 86,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 86,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 86,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 86,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 87,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 87,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 87,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 87,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 88,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 88,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 88,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 88,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 89,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 89,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 89,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 89,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 90,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 90,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 90,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 90,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 91,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 91,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 91,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 91,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 92,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 92,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 92,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 92,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 93,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 93,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 93,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 93,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 94,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 94,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 94,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 94,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 95,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 95,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 95,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 95,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 96,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 96,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 96,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 96,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 97,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 97,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 97,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 97,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 98,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 98,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 98,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 98,
+   "case": "transition_same_line",
+   "lifecycle": "reopened",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 99,
+   "case": "control",
+   "lifecycle": "open",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 99,
+   "case": "open_same_line",
+   "lifecycle": "open",
+   "other_edit": "same",
+   "stored": {
+    "body": "Stock ordered, awaiting delivery (B, online)",
+    "completed": false
+   },
+   "shown_A": "Stock ordered, awaiting delivery (B, online)",
+   "shown_B": "Stock ordered, awaiting delivery (B, online)",
+   "conflict_copies_A": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "conflict_copies_B": [
+    "Check stock and call supplier (A, offline)"
+   ],
+   "queued_edit": "conflict_copy"
+  },
+  {
+   "n": 99,
+   "case": "transition_only",
+   "lifecycle": "reopened",
+   "other_edit": "none",
+   "stored": {
+    "body": "Check stock and call supplier (A, offline)",
+    "completed": false
+   },
+   "shown_A": "Check stock and call supplier (A, offline)",
+   "shown_B": "Check stock and call supplier (A, offline)",
+   "conflict_copies_A": [],
+   "conflict_copies_B": [],
+   "queued_edit": "applied"
+  },
+  {
+   "n": 99,
    "case": "transition_same_line",
    "lifecycle": "reopened",
    "other_edit": "same",
